@@ -1,2 +1,4 @@
 *.csv
 .venv
+*.parquet
+__pycache__
